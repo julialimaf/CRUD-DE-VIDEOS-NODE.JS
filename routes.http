@@ -1,0 +1,29 @@
+POST http://localhost:8001/videos
+Content-type : application/json
+
+{
+    "title": "video jss",
+    
+    "description" : "video01",
+    "duration" : 139
+}
+
+
+###
+
+GET http://localhost:8001/videos?search=node
+
+
+###
+PUT http://localhost:8001/videos/ 
+Content-type : application/json
+
+{
+    "title": "video 02", 
+    
+    "description" : "video01",
+    "duration" : 139
+}
+###
+
+DELETE http://localhost:8001/videos/
